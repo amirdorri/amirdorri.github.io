@@ -444,7 +444,7 @@ export const content = {
         {
           role: 'Android Developer',
           company: 'Stinas',
-          period: '2 months',
+          period: 'present',
           loc: 'Tehran, Iran',
           bullets: [
             'Contributing to the development and continuous improvement of Pol Messenger, a messaging app with 40,000 users — published on Cafe Bazaar.',
